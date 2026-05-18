@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Презентация Сацкив</title>
+
+  <script>
+    const mobileLink = "https://www.figma.com/proto/BjD1tdHyEQjHW4EXaRPAEF/Progekt?node-id=0-1&p=f&t=gbU1NZv8creiKLIx-0&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=2500%3A23&show-proto-sidebar=1";
+    const desktopLink = "https://www.figma.com/proto/BjD1tdHyEQjHW4EXaRPAEF/Progekt?node-id=0-1&p=f&t=gbU1NZv8creiKLIx-0&scaling=min-zoom&content-scaling=fixed&starting-point-node-id=2459%3A351&show-proto-sidebar=1";
+
+    const isMobileByWidth = window.innerWidth <= 768;
+    const isMobileByDevice = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+
+    const targetLink = isMobileByWidth || isMobileByDevice
+      ? mobileLink
+      : desktopLink;
+
+    window.location.replace(targetLink);
+  </script>
+</head>
+<body>
+  <p>Открываем презентацию...</p>
+</body>
+</html>
